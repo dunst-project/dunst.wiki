@@ -13,7 +13,7 @@ On Debian and Debian-based distros you'll probably also need the *-dev packages.
 
 ## Arch
 
-dunst is available from the AUR as [dunst-git](https://aur.archlinux.org/packages/dunst-git/)
+Available from the AUR as [dunst-git](https://aur.archlinux.org/packages/dunst-git/)
 
 ## Debian
 

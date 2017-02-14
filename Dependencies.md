@@ -31,4 +31,6 @@ libcairo glibc libx11 libxinerama libxdg-basedir pango glib2 libxscrnsaver
 
 ## Ubuntu
 
-wip
+```
+libdbus-1-dev libx11-dev libxext-dev libxft-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk2.0-dev libxdg-basedir-dev
+```

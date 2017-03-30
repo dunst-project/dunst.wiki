@@ -1,4 +1,4 @@
-##Wiki
+## Wiki
 
 Welcome to the dunst wiki!
 
@@ -6,10 +6,10 @@ Welcome to the dunst wiki!
 * [Installation](Installation)
 * [FAQ](FAQ)
 
-##Frequently Asked Questions
+## Frequently Asked Questions
 
 Find or contribute answers to our [FAQ](FAQ).
 
-##Questions or need help?
+## Questions or need help?
 
 You can talk to us on the IRC channel: `#dunst` on Freenode.

@@ -20,7 +20,7 @@ Available from the AUR as [dunst-git](https://aur.archlinux.org/packages/dunst-g
 Using Debian Jessie, the dependencies are the same as the Ubuntu ones listed below:
 
 ```
-libdbus-1-dev libx11-dev libxext-dev libxft-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk2.0-dev libxdg-basedir-dev
+libdbus-1-dev libx11-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk2.0-dev libxdg-basedir-dev
 ```
 
 ## Fedora
@@ -36,5 +36,5 @@ libcairo glibc libx11 libxinerama libxdg-basedir pango glib2 libxscrnsaver
 ## Ubuntu
 
 ```
-libdbus-1-dev libx11-dev libxext-dev libxft-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk2.0-dev libxdg-basedir-dev
+libdbus-1-dev libx11-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk2.0-dev libxdg-basedir-dev
 ```

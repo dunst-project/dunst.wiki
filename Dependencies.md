@@ -30,7 +30,7 @@ wip
 ## Solus
 
 ```
-libcairo glibc libx11 libxinerama libxdg-basedir pango glib2 libxscrnsaver
+libcairo glibc libx11 libxinerama libxdg-basedir pango glib2 libxscrnsaver libxrandr-devel
 ```
 
 ## Ubuntu

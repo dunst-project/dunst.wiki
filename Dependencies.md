@@ -25,7 +25,9 @@ libdbus-1-dev libx11-dev libxrandr-dev libxss-dev libglib2.0-dev libpango1.0-dev
 
 ## Fedora
 
-wip
+```
+dbus-devel libX11-devel libXrandr-devel glib2-devel pango-devel gtk2-devel libxdg-basedir-devel libXScrnSaver-devel
+```
 
 ## Solus
 

@@ -9,5 +9,5 @@ cd dunst
 
 # compile and install
 make
-sudo make PREFIX=/usr install
+sudo make install
 ```

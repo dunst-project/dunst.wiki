@@ -1,6 +1,7 @@
 This is a list of packages needed to compile dunst for different distributions. If you find that anything is missing, please edit this page accordingly.
 
 - dbus
+- libxinerama
 - libxrandr
 - libxft
 - libxss

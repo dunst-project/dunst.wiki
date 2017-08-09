@@ -16,3 +16,7 @@
         gdbus call --session --dest org.freedesktop.DBus --object-path /org/freedesktop/Dbus --method org.freedesktop.DBus.ListNames
 
     Does not contain `org.freedesktop.Notifications`. If it does it means that another notification daemon is already running.
+
+* Icons are too big
+
+    Since the 1.2 version release, an option `max_icon_size` was introduced to scale down icons to a certain size. By default this option is set to 0 (it doesn't scale down icons), to change this behaviour you need to set this option in the global section of the config file. For reference, check out the [dunstrc](https://github.com/dunst-project/dunst/blob/master/dunstrc#L159) config example file.

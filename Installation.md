@@ -9,7 +9,8 @@ cd dunst
 
 # compile and install
 make
-sudo make install 
-(on Debian systems the preferred method to install is to use [checkinstall](https://wiki.debian.org/CheckInstall) so:
-'sudo checkinstall'
+sudo make install
 ```
+On Debian systems the preferred method to install is to use [checkinstall](https://wiki.debian.org/CheckInstall) in lieu of `sudo make install`
+
+`sudo checkinstall`

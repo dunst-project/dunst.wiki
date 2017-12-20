@@ -11,6 +11,6 @@ cd dunst
 make
 sudo make install
 ```
-On Debian systems the preferred method to install is to use [checkinstall](https://wiki.debian.org/CheckInstall) in lieu of `sudo make install`
+On Debian systems the preferred method to install is to use [checkinstall](https://wiki.debian.org/CheckInstall) instead of `sudo make install`
 
 `sudo checkinstall`

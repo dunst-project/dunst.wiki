@@ -9,6 +9,7 @@ This is a list of packages needed to compile dunst for different distributions. 
 - glib
 - pango/cairo
 - libgtk3.0
+- libnotify (for dunstify)
 
 On Debian and Debian-based distros you'll probably also need the *-dev packages.
 
@@ -48,4 +49,9 @@ libcairo glibc libx11 libxinerama libxdg-basedir pango glib2 libxscrnsaver libxr
 
 ```
 libdbus-1-dev libx11-dev libxinerama-dev libxrandr-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk-3-dev libxdg-basedir-dev
+```
+
+#### Optional dunstify dependency
+```
+apt install libnotify-dev
 ```

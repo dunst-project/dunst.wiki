@@ -17,3 +17,10 @@ On Debian systems the preferred method to install is to use [checkinstall](https
 PREFIX=/usr checkinstall # Prefix is necessary to systemclt service installation
 sudo dpkg -i dunst_*_amd64.deb # Install generated .deb
 ```
+
+### Optional `dunstify` binary
+
+```sh
+make dunstify
+cp -vs $(pwd)/dunstify ~/.local/bin/
+```

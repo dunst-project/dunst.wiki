@@ -27,11 +27,8 @@ libdbus-1-dev libx11-dev libxinerama-dev libxrandr-dev libxss-dev libglib2.0-dev
 
 ## Fedora
 
-**Out of date, updates needed:**
-Gtk2 was dropped in favour of gtk3
-
 ```
-dbus-devel libX11-devel libXrandr-devel glib2-devel pango-devel gtk2-devel libxdg-basedir-devel libXScrnSaver-devel
+dbus-devel libX11-devel libXrandr-devel glib2-devel pango-devel gtk3-devel libxdg-basedir-devel libXScrnSaver-devel libnotify-devel
 ```
 
 ## Solus

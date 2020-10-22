@@ -14,7 +14,7 @@ sudo make install
 On Debian systems the preferred method to install is to use [checkinstall](https://wiki.debian.org/CheckInstall) instead of `sudo make install`
 
 ```sh
-PREFIX=/usr checkinstall # Prefix is necessary to systemclt service installation
+PREFIX=/usr checkinstall # Prefix is necessary to systemctl service installation
 sudo dpkg -i dunst_*_amd64.deb # Install generated .deb
 ```
 

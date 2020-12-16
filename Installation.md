@@ -5,7 +5,7 @@ If not, don't worry, it's not hard to build it yourself.
 
 ### Optional tools
 
-Dunst comes with it's own script for sending notifications, `dunstify`. You might find it useful, however, to use a standard tool for that job. If so, install `notify-send`. It can't do everything that dunstify can, but it will work for most things.
+Dunst comes with it's own script for sending notifications, `dunstify`. This will probably be installed together with dunst. You might find it useful, however, to use a standard tool for that job. If so, install `notify-send`. It can't do everything that dunstify can, but it will work for most things.
 
 ## Building dunst yourself
 

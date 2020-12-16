@@ -1,4 +1,9 @@
-## Basics
+## Install with package manager
+
+Dunst is available in many package repositories. Chances are you can simply install it with your package manager.
+If not, don't worry, it's not hard to build it yourself.
+
+## Building dunst yourself
 
 After you have installed all the [dependencies](Dependencies) needed, you can build dunst:
 

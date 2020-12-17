@@ -57,6 +57,14 @@ other similar things). It can be specified per urgency or per notification, not 
 The `progress_bar` setting determines if a progress bar is drawn. Make sure it's set to
 true if you want to use it (this is the default).
 
+If you've configured it, it might look something like this
+
+![notification with progress bars](https://user-images.githubusercontent.com/23078054/102542111-98b01e00-40b1-11eb-967e-bc952430bd06.png)
+
+_A progress bar is drawn for every urgency_
+
+If you like it, the config for this can be found [here](https://gitlab.manjaro.org/profiles-and-settings/manjaro-theme-settings/-/blob/master/skel/.config/dunst/dunstrc).
+
 ### Conclusion
 
 The above command is very useful, and you could change your window manager config to run

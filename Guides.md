@@ -51,7 +51,7 @@ The settings you want to look at are `highlight`, `progress_bar`, `progress_bar_
 Most of these settings are self-explanatory, but I'll explain a few of them.
 
 The `highlight` setting changes the colour of the progress bar (and in the future maybe
-other similar things). It can be specified per urgency or per notitication, not in the
+other similar things). It can be specified per urgency or per notification, not in the
 [global] section.
 
 The `progress_bar` setting determines if a progress bar is drawn. Make sure it's set to

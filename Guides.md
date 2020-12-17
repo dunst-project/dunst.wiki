@@ -43,6 +43,19 @@ like "audio", and use the following command
 This passes a string named `x-cannonical-private-synchronous` with the value `audio` 
 to dunst. You can name the string `x-dunst-stack-tag` as well if you find it easier.
 
+### Configuring the progress bar
+
+After making such nice use of the progress bar, you might want to change how it looks.
+The settings you want to look at are `highlight`, `progress_bar`, `progress_bar_height`
+, `progress_bar_min_width`, `progress_bar_max_width` and `progress_bar_frame_width`.
+Most of these settings are self-explanatory, but I'll explain a few of them.
+
+The `highlight` setting changes the colour of the progress bar (and in the future maybe
+other similar things). It can be specified per urgency or per notitication, not in the
+[global] section.
+
+The `progress_bar` setting determines if a progress bar is drawn. Make sure it's set to
+true if you want to use it (this is the default).
 
 ### Conclusion
 

@@ -1,5 +1,19 @@
-## Guides
+# Guides
 
+## Debugging D-bus
+
+When you send a notification using `notify-send` or `dunstify` this information
+is sent to dunst over D-Bus. This information can be really useful in debugging
+dunst.
+To have a look at what is send to dunst over D-Bus, take a look at the output of
+the command
+
+`dbus-monitor path=/org/freedesktop/Notifications`
+
+This will tell you every time a notification is sent what the contents are of
+that notification and when it is closed again. The D-Bus is really easy to
+integrate with your program, so you could create an application that does
+something every time a dunst notification is closed.
 
 ## Using the progress bar for volume notifications
 

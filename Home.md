@@ -25,6 +25,10 @@ If it worked, great! You can now start customizing your dunstrc.
 In the example config there are lots of comments that will help you understand the different options. Look at the man page for a more extensive explanation.
 
 
+## Guides
+
+Check out the [guides](Guides) for in depth explanations with examples.
+
 ## Frequently Asked Questions
 
 Find answers to our [FAQ on the website](https://dunst-project.org/faq/).

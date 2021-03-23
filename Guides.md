@@ -17,13 +17,11 @@ something every time a dunst notification is closed.
 
 ## Using the progress bar for volume notifications
 
-Since not too long, dunst has the ability to draw a progress bar under the notification.
+With [PR 775](https://github.com/dunst-project/dunst/pull/775) merged, dunst has the ability to draw a progress bar under the notification.
 This is very useful for brightness or volume notifications. This guide will explain how
 to use and customize that progress bar.
 
-This feature has not yet been released, but it's available on the master branch.
-
-First check your dunst version is recent enough. The current git version or everything
+First check if your dunst version is recent enough. The current git master or everything
 after 1.6.0 should be good.
 
 To test if you can see a progress bar, use this command:

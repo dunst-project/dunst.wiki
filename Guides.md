@@ -86,3 +86,41 @@ done for brightness changes.
 You might run into some trouble, however when the change in
 volume or brightness is not yet available to the brightness command. To look at a completely
 working example you could use, look at the [progress-notify.sh](https://github.com/dunst-project/dunst/blob/master/contrib/progress-notify.sh) script from the contrib directory.
+
+## Using notification actions
+
+Dunst has support for notification actions, which allow you to immediately react upon receiving a notification without first opening the app. You can for example mark a message as read, or click to view the rest of the email. After a notification is closed, however, the action is also invalidated. In other words, you can't activate the action of a notifications that is pulled from your history.
+
+### Sending notifications with an action
+
+You can send a notification with an action using dunstify:
+`dunstify -A yes,ACCEPT -A no,DECLINE "Call waiting"`
+
+The first word after `-A` is the name of the action and the string after the comma is the description.
+
+### Activating an action
+
+There are a two ways you can activate an action:
+
+
+#### Open the context menu and choose the action
+To open the context menu, first add the following to your dunstrc:
+```ini
+[global]
+    mouse_middle_click = context,close_current #close_current is optional
+```
+
+After saving that and restarting dunst you can activate the action by middle clicking on it. This will open dmenu (or the dmenu alternative you've configured in your dunstrc) with the different actions you can activate. If you've used the dunstify command from above, you'll see the action you've chosen printed in stdout.
+
+#### Activate it directly
+
+Add the following to your dunstrc:
+```ini
+[global]
+    mouse_middle_click = do_action,close_current #close_current is optional
+
+[all_notifications] # A rule that matches all notifications
+    action_name = "no" # Optional, to activate the action "no" automatically
+```
+
+If you now middle click on a notification the action is activated directly, if available. Otherwise a context menu is opened as well.

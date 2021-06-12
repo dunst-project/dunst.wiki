@@ -18,7 +18,7 @@ There should see a notifications that looks something like this:
 
 ![It works notification]( https://user-images.githubusercontent.com/23078054/102394741-79928d00-3fda-11eb-9cb2-0fc5853c0741.png)
 
-It may look differently, depending on the configuration. To check if you're actually running dunst and not another notification daemon, run `dunstctl version`. It will also tell you what version of dunst is running. If dunst is not running, then run `dunst` before sending a notification.
+It may look differently, depending on the configuration. To check if you're actually running dunst and not another notification daemon, run `dunstctl debug`. It will also tell you what version of dunst is running. If dunst is not running, then run `dunst` before sending a notification.
 
 If it worked, great! You can now start customizing your dunstrc.
 

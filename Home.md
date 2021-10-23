@@ -22,7 +22,7 @@ It may look differently, depending on the configuration. To check if you're actu
 
 If it worked, great! You can now start customizing your dunstrc.
 
-In the example config there are lots of comments that will help you understand the different options. Look at the man page for a more extensive explanation. For inspiration take a look at this [isssue](https://github.com/dunst-project/dunst/issues/826). Feel free to post your own too.
+In the example config there are lots of comments that will help you understand the different options. Look at the man page for a more extensive explanation. For inspiration take a look at this [issue](https://github.com/dunst-project/dunst/issues/826). Feel free to post your own too.
 
 
 ## Guides

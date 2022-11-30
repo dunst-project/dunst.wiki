@@ -37,4 +37,4 @@ If you want to contribute, open a Pull request at [dunst-project/dunst-project.o
 
 ## Questions or need help?
 
-You can talk to us on the IRC channel: `#dunst` on Freenode.
+You can talk to us on the IRC channel: `#dunst` on Libera.

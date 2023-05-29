@@ -156,7 +156,7 @@ like "audio", and use the following command
 
 ```dunstify -h string:x-canonical-private-synchronous:audio "Volume: " -h int:value:"`ponymix get-volume`"```
 
-This passes a string named `x-cannonical-private-synchronous` with the value `audio` 
+This passes a string named `x-canonical-private-synchronous` with the value `audio` 
 to dunst. You can name the string `x-dunst-stack-tag` as well if you find it easier.
 
 ### Configuring the progress bar

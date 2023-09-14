@@ -8,7 +8,7 @@ Welcome to the dunst wiki!
 ## Getting started
 
 First install dunst, see [Installation](Installation). After installation, you can start right away.
-Copy the example dunstrc from `/etc/dunst/dunstrc` to `~/.config/dunst/dunstrc` .
+Copy the example dunstrc from `/etc/xdg/dunst/dunstrc` to `~/.config/dunst/dunstrc` .
 
 Try using this command to see if everything works:
 

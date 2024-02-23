@@ -7,8 +7,14 @@ This is a list of packages needed to compile dunst for different distributions. 
 - libxss
 - libxdg-basedir
 - glib
+- gdk-pixbuf
+- librsvg (runtime dependency of gdk-pixbuf)
 - pango/cairo
-- libnotify (for dunstify)
+- libnotify (for dunstify, optional)
+- wayland-client (for wayland, optional)
+- wayland-cursor (for wayland, optional)
+
+**note: the sections below are out of date**
 
 On Debian and Debian-based distros you'll probably also need the *-dev packages.
 

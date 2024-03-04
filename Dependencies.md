@@ -1,3 +1,21 @@
+Dunst requires these libraries to compile.
+
+gio-2.0
+gdk-pixbuf-2.0
+glib-2.0
+pangocairo 
+libnotify
+wayland-client
+wayland-cursor
+x11
+xinerama
+xext
+xrandr
+xscrnsaver
+
+
+
+
 This is a list of packages needed to compile dunst for different distributions. If you find that anything is missing, please edit this page accordingly.
 
 - dbus

@@ -13,49 +13,42 @@ Dunst requires these libraries to compile.
 * xrandr (optional, for xorg)
 * xscrnsaver (optional, for xorg)
 
-Additionally, gdk-pixbuf has librsvg as an optional runtime dependency.
+Additionally, gdk-pixbuf has *librsvg* as an *optional runtime dependency* (for loading svg files).
 
-
-**note: the sections below are out of date**
-
-On Debian and Debian-based distros you'll probably also need the *-dev packages.
 
 ## Arch
 
 Available from the AUR as [dunst-git](https://aur.archlinux.org/packages/dunst-git/)
 
-## Debian
+## Debian and Ubuntu
 
-Using Debian Jessie, the dependencies are the same as the Ubuntu ones listed below:
+in general, on Debian and Debian-based distros you'll need also the *-dev packages.
 
 ```
-libdbus-1-dev libx11-dev libxinerama-dev libxrandr-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk-3-dev libxdg-basedir-dev libnotify-dev
+libdbus-1-dev libx11-dev libxinerama-dev libxrandr-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk-3-dev libxdg-basedir-dev libgdk-pixbuf-2.0-dev
 ```
 
-## Fedora
+#### Optional dunstify dependency
+```
+apt install libnotify-dev
+```
+
+
+## Outdated sections
+
+**May be no longer relevant!**
+
+### Fedora
 
 ```
 dbus-devel libX11-devel libXrandr-devel glib2-devel pango-devel gtk3-devel libxdg-basedir-devel libXScrnSaver-devel libnotify-devel
 ```
 
-## Solus
+### Solus
 
 **Out of date, updates needed:**
 Gtk2 was dropped in favour of gtk3
 
 ```
 libcairo glibc libx11 libxinerama libxdg-basedir pango glib2 libxscrnsaver libxrandr-devel
-```
-
-## Ubuntu
-
-### 
-
-```
-libdbus-1-dev libx11-dev libxinerama-dev libxrandr-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk-3-dev libxdg-basedir-dev
-```
-
-#### Optional dunstify dependency
-```
-apt install libnotify-dev
 ```

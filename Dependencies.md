@@ -1,36 +1,20 @@
 Dunst requires these libraries to compile.
 
-gio-2.0
-gdk-pixbuf-2.0
-glib-2.0
-pangocairo 
-libnotify
-wayland-client
-wayland-cursor
-x11
-xinerama
-xext
-xrandr
-xscrnsaver
+* gio-2.0
+* gdk-pixbuf-2.0
+* glib-2.0
+* pangocairo
+* libnotify (optional, for dunstify)
+* wayland-client (optional, for wayland)
+* wayland-cursor (optional, for wayland)
+* x11 (optional, for xorg)
+* xinerama (optional, for xorg)
+* xext (optional, for xorg)
+* xrandr (optional, for xorg)
+* xscrnsaver (optional, for xorg)
 
+Additionally, gdk-pixbuf has librsvg as an optional runtime dependency.
 
-
-
-This is a list of packages needed to compile dunst for different distributions. If you find that anything is missing, please edit this page accordingly.
-
-- dbus
-- libxinerama
-- libxrandr
-- libxft
-- libxss
-- libxdg-basedir
-- glib
-- gdk-pixbuf
-- librsvg (runtime dependency of gdk-pixbuf)
-- pango/cairo
-- libnotify (for dunstify, optional)
-- wayland-client (for wayland, optional)
-- wayland-cursor (for wayland, optional)
 
 **note: the sections below are out of date**
 

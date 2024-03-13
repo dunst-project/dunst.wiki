@@ -29,7 +29,11 @@ sudo dpkg -i dunst_*_amd64.deb # Install generated .deb
 
 ### Optional `dunstify` binary
 
+Dunstify is enabled by default. To build without dunstify set `DUNSTIFY` to `0`.
+
 ```sh
-make dunstify
-cp -vs $(pwd)/dunstify ~/.local/bin/
+# This builds without dunstify
+DUNSTIFY=0 make all
 ```
+
+To install dunstify you can simply use `make install` (given that it was not disabled).

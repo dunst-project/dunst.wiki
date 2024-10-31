@@ -15,6 +15,8 @@ Dunst requires these libraries to compile.
 
 Additionally, gdk-pixbuf has *librsvg* as an *optional runtime dependency* (for loading svg files).
 
+NOTE: dunstctl uses the *busctl* for displaying rules and history. This command is usually provided by systemd.
+In systems without systemd this can be installed with [elogind](https://github.com/elogind/elogind) or [basu](https://sr.ht/~emersion/basu/).
 
 ## Arch
 
@@ -25,7 +27,7 @@ Available from the AUR as [dunst-git](https://aur.archlinux.org/packages/dunst-g
 in general, on Debian and Debian-based distros you'll need also the *-dev packages.
 
 ```
-libdbus-1-dev libx11-dev libxinerama-dev libxrandr-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk-3-dev libxdg-basedir-dev libgdk-pixbuf-2.0-dev
+libdbus-1-dev libx11-dev libxinerama-dev libxrandr-dev libxss-dev libglib2.0-dev libpango1.0-dev libgtk-3-dev libxdg-basedir-dev libgdk-pixbuf-2.0-dev librsvg-2.0
 ```
 
 #### Optional dunstify dependency

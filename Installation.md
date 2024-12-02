@@ -13,7 +13,7 @@ Dunst comes with it's own script for sending notifications, `dunstify`. This wil
 
 After you have installed all the [dependencies](Dependencies) needed, you can build dunst:
 
-```bash
+```sh
 # clone the repository
 git clone https://github.com/dunst-project/dunst.git
 cd dunst

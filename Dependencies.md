@@ -26,12 +26,13 @@ Available from the AUR as [dunst-git](https://aur.archlinux.org/packages/dunst-g
 
 In general, on Debian and Debian-based distros (and many other binary based distros) you'll need also the `*-dev` packages.
 
-```
+```sh
 apt install libdbus-1-dev libx11-dev libxinerama-dev libxrandr-dev libxss-dev libglib2.0-dev \
     libpango1.0-dev libgtk-3-dev libxdg-basedir-dev libgdk-pixbuf-2.0-dev librsvg-2.0
 ```
 
-#### Optional dunstify dependency
-```
+### Optional dunstify dependency
+
+```sh
 apt install libnotify-dev
 ```

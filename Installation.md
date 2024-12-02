@@ -3,11 +3,13 @@
 Dunst is available in many package repositories. Chances are you can simply install it with your package manager.
 If not, don't worry, it's not hard to build it yourself.
 
+You can check the version of Dunst available with your package manager on [Repology](https://repology.org/project/dunst/versions).
+
 ### Optional tools
 
 Dunst comes with it's own script for sending notifications, `dunstify`. This will probably be installed together with dunst. You might find it useful, however, to use a standard tool for that job. If so, install `notify-send`. It can't do everything that dunstify can, but it will work for most things.
 
-## Building dunst yourself
+## Building it yourself
 
 After you have installed all the [dependencies](Dependencies) needed, you can build dunst:
 
@@ -20,7 +22,8 @@ cd dunst
 make
 sudo make install
 ```
-On Debian systems the preferred method to install is to use [checkinstall](https://wiki.debian.org/CheckInstall) instead of `sudo make install`
+
+On Debian (and derivatives) systems the preferred method to install is to use [checkinstall](https://wiki.debian.org/CheckInstall) instead of `sudo make install`
 
 ```sh
 PREFIX=/usr checkinstall # Prefix is necessary to systemctl service installation
@@ -36,4 +39,4 @@ Dunstify is enabled by default. To build without dunstify set `DUNSTIFY` to `0`.
 DUNSTIFY=0 make all
 ```
 
-To install dunstify you can simply use `make install` (given that it was not disabled).
+Dunstify is then install by `make install` (given that it was not disabled).

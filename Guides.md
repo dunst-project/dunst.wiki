@@ -1,5 +1,3 @@
-# Guides
-
 ## Understanding rules
 
 Dunst offers some very powerful configuration options in the form of rules. With

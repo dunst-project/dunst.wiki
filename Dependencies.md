@@ -18,10 +18,6 @@ Additionally, `gdk-pixbuf` has `librsvg` as an **optional runtime dependency** (
 NOTE: dunstctl uses `busctl` for displaying rules and history. This command is *usually* provided by systemd.
 In systems without systemd this can be installed with [elogind](https://github.com/elogind/elogind) or [basu](https://sr.ht/~emersion/basu/).
 
-## Arch
-
-Available from the AUR as [dunst-git](https://aur.archlinux.org/packages/dunst-git/)
-
 ## Debian and Ubuntu
 
 In general, on Debian and Debian-based distros (and many other binary based distros) you'll need also the `*-dev` packages.

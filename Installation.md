@@ -11,7 +11,7 @@ Dunst comes with it's own script for sending notifications, `dunstify`. This wil
 
 ## Building it yourself
 
-After you have installed all the [dependencies](../Dependencies) needed, you can build dunst:
+After you have installed all the [dependencies](./Dependencies) needed, you can build dunst:
 
 ```sh
 # clone the repository

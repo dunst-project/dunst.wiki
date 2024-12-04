@@ -5,9 +5,48 @@ If not, don't worry, it's not hard to build it yourself.
 
 You can check the version of Dunst available with your package manager on [Repology](https://repology.org/project/dunst/versions).
 
-### Optional tools
+### Arch
 
-Dunst comes with it's own script for sending notifications, `dunstify`. This will probably be installed together with dunst. You might find it useful, however, to use a standard tool for that job. If so, install `notify-send`. It can't do everything that dunstify can, but it will work for most things.
+On Arch linux you can get dunst from the *Extra* repository as [dunst](https://archlinux.org/packages/extra/x86_64/dunst/)
+or from the *AUR* as [dunst-git](https://aur.archlinux.org/packages/dunst-git/).
+
+### Debian and Ubuntu
+
+On Debian and derivatives you can install Dunst with
+
+```sh
+apt install dunst
+```
+
+### Gentoo
+
+See the Gentoo [wiki page](https://wiki.gentoo.org/wiki/Dunst).
+
+```sh
+emerge --ask --verbose x11-misc/dunst
+```
+
+### Void
+
+Dunst is available in the `current` repository.
+
+```sh
+xbps-install dunst
+```
+
+### FreeBSD
+
+You can install directly from the repository with
+```sh
+pkg install sysutils/dunst
+```
+
+Alternatively a [dunst port](https://cgit.freebsd.org/ports/tree/sysutils/dunst) is available in the ports tree.
+
+```sh
+cd /usr/ports/sysutils/dunst/
+make install clean
+```
 
 ## Building it yourself
 
@@ -29,17 +68,6 @@ On Debian (and derivatives) systems the preferred method to install is to use [c
 PREFIX=/usr checkinstall # Prefix is necessary to systemctl service installation
 sudo dpkg -i dunst_*_amd64.deb # Install generated .deb
 ```
-
-### Optional dunstify binary
-
-Dunstify is enabled by default. To build without dunstify set `DUNSTIFY` to `0`.
-
-```sh
-# This builds without dunstify
-DUNSTIFY=0 make all
-```
-
-Dunstify is then install by `make install` (given that it was not disabled).
 
 ### Make parameters
 
@@ -70,3 +98,21 @@ So when building with `make PREFIX=/usr`, you have to install it with `make PREF
 | SERVICEDIR\_SYSTEMD |`<PATH>` | `${PREFIX}/lib/systemd/user`| The path to put the systemd user service file. Unused, if `SYSTEMD=0`. |
 | SERVICEDIR\_DBUS    |`<PATH>` | `${DATADIR}/dbus-1/services` | The path to put the dbus service file. |
 | EXTRA\_CFLAGS       |`<FLAGS>`| _unset_ | Additional flags for the compiler.|
+
+
+## Optional tools (dunstify)
+
+Dunst comes with it's own program for sending notifications, `dunstify`.
+If you installed dunst with a package manager this will probably be installed as well.
+
+You might find it useful, however, to use a standard tool for that job.
+If so, install `notify-send`. It can't do everything that dunstify can, but it will work for most things.
+
+If you are building from source dunstify is *enabled by default*.
+To build without dunstify set `DUNSTIFY` to `0`.
+
+```sh
+# This builds without dunstify
+DUNSTIFY=0 make all
+DUNSTIFY=0 make install
+```

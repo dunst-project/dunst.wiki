@@ -10,6 +10,10 @@ You can check the version of Dunst available with your package manager on [Repol
 On Arch linux you can get dunst from the *Extra* repository as [dunst](https://archlinux.org/packages/extra/x86_64/dunst/)
 or from the *AUR* as [dunst-git](https://aur.archlinux.org/packages/dunst-git/).
 
+```sh
+pacman -S dunst
+```
+
 ### Debian and Ubuntu
 
 On Debian and derivatives (Ubuntu, Kali, Cinnamon, etc.) you can install Dunst with

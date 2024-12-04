@@ -34,6 +34,12 @@ Dunst is available in the `current` repository.
 xbps-install dunst
 ```
 
+### Fedora
+
+```sh
+dnf install dunst
+```
+
 ### FreeBSD
 
 You can install directly from the repository with

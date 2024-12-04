@@ -72,7 +72,7 @@ On Debian (and derivatives) systems the preferred method to install is to use [c
 
 ```sh
 PREFIX=/usr checkinstall # Prefix is necessary to systemctl service installation
-sudo dpkg -i dunst_*_amd64.deb # Install generated .deb
+sudo dpkg -i dunst_*.deb # Install generated .deb
 ```
 
 ### Make parameters

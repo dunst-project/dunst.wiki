@@ -10,3 +10,4 @@
      * [Using the progress bar](https://github.com/dunst-project/dunst/wiki/Guides#using-the-progress-bar-for-volume-notifications)
      * [Using notification actions](https://github.com/dunst-project/dunst/wiki/Guides#using-notification-actions)
 
+* [FAQ](FAQ)

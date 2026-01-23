@@ -2,9 +2,6 @@
 
 Welcome to the dunst wiki!
 
-* [Dependencies](Dependencies)
-* [Installation](Installation)
-
 ## Getting started
 
 First install dunst, see [Installation](Installation). After installation, you can start right away.
@@ -31,10 +28,10 @@ Check out the [guides](Guides) for in depth explanations with examples.
 
 ## Frequently Asked Questions
 
-Find answers to our [FAQ on the website](https://dunst-project.org/faq/).
+Find answers to our [FAQ section](FAQ). 
 
-If you want to contribute, open a Pull request at [dunst-project/dunst-project.org](https://github.com/dunst-project/dunst-project.org)
+Feel free to contribute to our wiki to help other users.
 
 ## Questions or need help?
 
-You can talk to us on the IRC channel: `#dunst` on Libera.
+Please open an issue (after carefully checking for duplicates) or start a Discussion.
